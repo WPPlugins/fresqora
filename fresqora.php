@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Fresqora
+ * Plugin Name:       Fresqora – Outdated Content Finder & Content Audit
  * Plugin URI:        https://wordpress.org/plugins/fresqora/
  * Description:       Find outdated content before your readers do: past years in titles, expired dates, stale "as of" phrases and overdue reviews, with a review workflow, an editor panel and a "Last reviewed" block.
  * Version:           1.0.0
