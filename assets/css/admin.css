@@ -1,0 +1,199 @@
+/* Fresqora admin screens. */
+
+.fresqora-wrap .fresqora-lead {
+	max-width: 760px;
+	font-size: 14px;
+}
+
+.fresqora-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 12px;
+	max-width: 960px;
+	margin: 20px 0;
+}
+
+.fresqora-card {
+	display: block;
+	padding: 14px 18px;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #8c8f94;
+	border-radius: 4px;
+	background: #fff;
+	color: #1d2327;
+	text-decoration: none;
+}
+
+a.fresqora-card:hover,
+a.fresqora-card:focus {
+	color: #1d2327;
+	border-color: #8c8f94;
+}
+
+.fresqora-card.is-current {
+	box-shadow: 0 0 0 2px #2271b1;
+}
+
+.fresqora-card.is-stale {
+	border-left-color: #d63638;
+}
+
+.fresqora-card.is-soon {
+	border-left-color: #dba617;
+}
+
+.fresqora-card.is-fresh {
+	border-left-color: #00a32a;
+}
+
+.fresqora-card.is-total {
+	border-left-color: #2271b1;
+}
+
+.fresqora-card-label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: #50575e;
+}
+
+.fresqora-number {
+	display: block;
+	margin-top: 4px;
+	font-size: 26px;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.fresqora-scan {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 12px;
+}
+
+.fresqora-scan-progress {
+	width: 220px;
+}
+
+.fresqora-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.7;
+	white-space: nowrap;
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.fresqora-badge.is-stale {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.fresqora-badge.is-soon {
+	background: #fcf9e8;
+	color: #6b4e00;
+}
+
+.fresqora-badge.is-fresh {
+	background: #edfaef;
+	color: #005c12;
+}
+
+.fresqora-muted {
+	color: #646970;
+}
+
+.fresqora-results {
+	margin-top: 12px;
+}
+
+.fresqora-results td {
+	vertical-align: top;
+}
+
+.fresqora-results td:first-child {
+	width: 26%;
+}
+
+.fresqora-row-actions {
+	margin-top: 8px;
+}
+
+.fresqora-score {
+	font-size: 16px;
+	font-weight: 600;
+}
+
+.fresqora-issues {
+	margin: 0;
+}
+
+.fresqora-issues li {
+	margin: 0 0 8px;
+	padding-left: 10px;
+	border-left: 3px solid #dba617;
+}
+
+.fresqora-issues li.is-overdue,
+.fresqora-issues li.is-title_year,
+.fresqora-issues li.is-expired_date {
+	border-left-color: #d63638;
+}
+
+.fresqora-snippet {
+	display: block;
+	margin-top: 3px;
+	color: #50575e;
+	font-style: italic;
+}
+
+.fresqora-ignore {
+	margin-left: 6px;
+	font-size: 12px;
+}
+
+.fresqora-empty {
+	max-width: 760px;
+	margin-top: 12px;
+	padding: 12px 16px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.fresqora-footnote {
+	margin-top: 24px;
+	max-width: 760px;
+}
+
+.fresqora-check {
+	display: block;
+	margin: 0 0 6px;
+}
+
+/* Dashboard widget. */
+
+.fresqora-widget-counts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 18px;
+	margin: 0 0 12px;
+}
+
+.fresqora-widget-counts li {
+	margin: 0;
+}
+
+.fresqora-widget-counts .is-stale strong {
+	color: #b32d2e;
+}
+
+.fresqora-widget-list li {
+	margin-bottom: 10px;
+}

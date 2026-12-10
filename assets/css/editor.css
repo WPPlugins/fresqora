@@ -1,0 +1,83 @@
+/* Fresqora panel in the block editor. */
+
+.fresqora-panel__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.fresqora-panel__score {
+	font-weight: 600;
+}
+
+.fresqora-panel__muted,
+.fresqora-panel__help {
+	color: #757575;
+	font-size: 12px;
+}
+
+.fresqora-panel__error {
+	color: #b32d2e;
+}
+
+.fresqora-panel__issues {
+	margin: 8px 0 16px;
+}
+
+.fresqora-panel__issues li {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	margin: 0 0 12px;
+	padding-left: 8px;
+	border-left: 3px solid #dba617;
+}
+
+.fresqora-panel__issues li.is-overdue,
+.fresqora-panel__issues li.is-title_year,
+.fresqora-panel__issues li.is-expired_date {
+	border-left-color: #d63638;
+}
+
+.fresqora-panel__issues q {
+	font-style: italic;
+	color: #50575e;
+}
+
+.fresqora-panel__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.fresqora-panel__review {
+	margin-top: 16px;
+}
+
+.fresqora-panel .fresqora-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.fresqora-panel .fresqora-badge.is-stale {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.fresqora-panel .fresqora-badge.is-soon {
+	background: #fcf9e8;
+	color: #6b4e00;
+}
+
+.fresqora-panel .fresqora-badge.is-fresh {
+	background: #edfaef;
+	color: #005c12;
+}

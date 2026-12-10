@@ -1,0 +1,65 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "fresqora/reviewed",
+	"version": "1.0.0",
+	"title": "Last Reviewed",
+	"category": "theme",
+	"icon": "yes-alt",
+	"description": "Shows readers when this content was last reviewed, or when it was last updated. Works in posts and in templates.",
+	"keywords": [
+		"reviewed",
+		"updated",
+		"date",
+		"freshness",
+		"trust"
+	],
+	"textdomain": "fresqora",
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"attributes": {
+		"reviewedText": {
+			"type": "string",
+			"default": ""
+		},
+		"updatedText": {
+			"type": "string",
+			"default": ""
+		},
+		"fallback": {
+			"type": "string",
+			"default": "modified",
+			"enum": [
+				"modified",
+				"hide"
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": true,
+		"color": {
+			"background": true,
+			"text": true,
+			"link": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		},
+		"__experimentalBorder": {
+			"color": true,
+			"radius": true,
+			"style": true,
+			"width": true
+		}
+	},
+	"editorScript": "fresqora-reviewed-editor",
+	"render": "file:./render.php"
+}
